@@ -24,7 +24,8 @@
 ## Explicacion del repositorio
 
 ### La aplicación consta de 4 opciones que aparecen en el siguiente diagrama de flujo:
+https://github.com/aigora/twQ103-clininca/blob/master/DiagramaInicial.pdf
 
-
+### La primera opción es: La de entrar ya como un usuario registrado, el cual tiene su fichero con su nombre 
 
 
