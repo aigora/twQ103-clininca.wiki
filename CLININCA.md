@@ -26,6 +26,13 @@
 ### La aplicación consta de 4 opciones que aparecen en el siguiente diagrama de flujo:
 https://github.com/aigora/twQ103-clininca/blob/master/DiagramaInicial.pdf
 
-### La primera opción es: La de entrar ya como un usuario registrado, el cual tiene su fichero con su nombre 
+#### Este diagrama explica las 3 primeras opciones https://github.com/aigora/twQ103-clininca/blob/master/Diagramas1-3-CLININCA.pdf
 
+#### La primera opción es: La de entrar ya como un usuario registrado, el cual tiene su fichero con su nombre de usuario y contraseña,y las donaciones que ha realizado. Si introduces un usuario ya registrado este te permite la opción de registrarse o acceder como invitado. Y si el usuario introducido es correcto lees la información de las onges y luego puedes donar o no
+
+#### La segunda opción es la de registrarse como usuario nuevo, sin que el nombre de usuario esté ya registrado, y obtener los mismo beneficios de un usuario registrado.
+
+#### La tercera opción te permite acceder como invitado , leer el repositorio de ons y donar o no.
+
+#### Y la cuarta opción es para salir del programa.Este diagrama explica su funcionamiento https://github.com/aigora/twQ103-clininca/blob/master/DiagramaCuartaOpcion.pdf
 
