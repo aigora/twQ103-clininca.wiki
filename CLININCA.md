@@ -10,7 +10,7 @@
 
 ### La motivación inicial del trabajo era exponer la labor de las ongs mediante una aplicacion que te permitiera conocer su trabajo, y apoyarlas economicamente.
 
-#### Los objetivos iniciales eran: 
+### Los objetivos iniciales eran: 
 #### 1.Crear un repositorio con 3 área de ongs cada uno con 3 de ellas y exponer su trabajo 
 #### 2.Darle la posibilidad a los que utilizan la aplicacion de  registrarse y asociarse a ellas, o donar dinero.
 #### 3.Para los que accedieran como invitados proponerles la opcion de registrarse en la guía de ongs, obteniendo los beneficios de los usuarios registrados o simplemente la opción de donar, si únicamente quisiesen conocer las ongs y su trabajo
