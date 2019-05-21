@@ -4,7 +4,8 @@
 
 ### Esta plataforma permite conocer estas ONG, a que se #dedican, como también a los usuarios registrados o no registrados la opcion de donar a las ongs presentadas.
 
-### El logo escogido representa y transmite la esencia de nuestro trabajo, que es la importancia de las ongs con el medioambiente y el trabajo que hacen en el.El logo es :
+### El logo escogido representa y transmite la esencia de nuestro trabajo, que es la importancia de las ongs con el medioambiente y el trabajo que hacen en el.El logo es : https://github.com/aigora/twQ103-clininca/blob/master/logo.png
+
 
 ## Motivación,objetivos principales y el resultado obtenido
 
@@ -21,7 +22,6 @@
 #### 3. O también, otras alternativa que son: registarse y tener las mismas posibilidades de un usuarios registrados , o acceder como invitado y donar.
 
 ## Explicacion del repositorio
-
 
 
 
