@@ -4,4 +4,4 @@
 
 ## Esta plataforma permite conocer estas ONG, a que se #dedican, como también a los usuarios registrados o no registrados la opcion de donar a las ongs presentadas.
 
-## El logo que escogimos representa y transmite la esencia de nuestro trabajo, que es la importancia de las ongs con el medioambiente.El logo es :
+### El logo que escogimos representa y transmite la esencia de nuestro trabajo, que es la importancia de las ongs con el medioambiente.El logo es :
