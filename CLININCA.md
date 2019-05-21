@@ -23,8 +23,9 @@
 
 ## Explicacion del repositorio
 
-### La aplicación consta de 4 opciones que aparecen en el siguiente diagrama de flujo:
+### La aplicación consta de 4 opciones que aparecen en el siguiente diagrama de flujo, e imagen
 https://github.com/aigora/twQ103-clininca/blob/master/DiagramaInicial.pdf
+![](https://github.com/aigora/twQ103-clininca/blob/master/Imagen%20inicio.jpeg)
 
 #### Este diagrama explica las 3 primeras opciones https://github.com/aigora/twQ103-clininca/blob/master/Diagramas1-3-CLININCA.pdf
 
