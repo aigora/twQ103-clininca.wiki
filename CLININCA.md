@@ -32,7 +32,7 @@ https://github.com/aigora/twQ103-clininca/blob/master/DiagramaInicial.pdf
 
 #### La segunda opción es la de registrarse como usuario nuevo, sin que el nombre de usuario esté ya registrado, y obtener los mismo beneficios de un usuario registrado.
 
-#### La tercera opción te permite acceder como invitado , leer el repositorio de ons y donar o no.
+#### La tercera opción te permite acceder como invitado , leer el repositorio de ongs y la posibilidad de donar.
 
 #### Y la cuarta opción es para salir del programa.Este diagrama explica su funcionamiento https://github.com/aigora/twQ103-clininca/blob/master/DiagramaCuartaOpcion.pdf
 
