@@ -8,10 +8,13 @@
 
 ## Motivación,objetivos principales y el resultado obtenido
 
-### La motivación inicial del trabajo era exponer la labor de las ongs mediante una aplicacion que te permitiera conocer su trabajo, que es tan importante hoy en día.
+### La motivación inicial del trabajo era exponer la labor de las ongs mediante una aplicacion que te permitiera conocer su trabajo, y apoyarlas economicamente.
 
-#### Los objetivos iniciales eran: 1.Crear un repositorio con 3 área de ongs cada uno con 3 de ellas , exponer su trabajo en el medio ambiente y darle la posibilidad de los que quisieran registrarse de asociarse a ellas, y donarles dinero para que pudiesen realizar mejor su labor.Y para los que accedieran como invitados proponerles la opcion de registrarse en la guía de ongs, obteniendo los beneficios de los usuarios registrados o simplemente la opción de donar.
+#### Los objetivos iniciales eran: 
+ ### 1.Crear un repositorio con 3 área de ongs cada uno con 3 de ellas y exponer su trabajo 
+ ### 2.Darle la posibilidad a los que utilizan la aplicacion de  registrarse y asociarse a ellas, o donar dinero.
+### 3.Para los que accedieran como invitados proponerles la opcion de registrarse en la guía de ongs, obteniendo los beneficios de los usuarios registrados o simplemente la opción de donar, si únicamente quisiesen conocer las ongs y su trabajo
 
-### El resultado obtenido fue una guía de ongs con tres ámbitos que son : medioambiente, ayuda humanitaria y protección de animales. En la cual los usuarios pueden donar y almacenar los datos de la donación en un fichero con sus nombres de usuario y contraseña. O también otra alternativa que es la de registarse y tener los mismos
+### El resultado obtenido fue una guía de ongs con tres ámbitos que son : medioambiente, ayuda humanitaria y protección de animales. En la cual los usuarios pueden donar y almacenar los datos de la donación en un fichero con sus nombres de usuario y contraseña. O también, otras alternativa que son: registarse y tener las mismas posibilidades de un usuarios registrados , o acceder como invitado y donar.
 
 
