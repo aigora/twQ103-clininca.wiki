@@ -23,5 +23,8 @@
 
 ## Explicacion del repositorio
 
+### La aplicación consta de 4 opciones que aparecen en el siguiente diagrama de flujo:
+
+
 
 
