@@ -1,4 +1,4 @@
-##Presentación del proyecto
+## Presentación del proyecto
                      
 ###  Clininca es un concepto de repositorio basado en C, que permite mostrar las mejores ONGs de tres sectores a distinguir: ayuda humanitaria, medio ambiente y protección de animales. 
 
